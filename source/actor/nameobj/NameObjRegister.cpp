@@ -1,4 +1,4 @@
-#include "actor/nameobj/NameObjRegister.h"
+#include "actor/NameObj/NameObjRegister.h"
 
 NameObjRegister::NameObjRegister()
 {

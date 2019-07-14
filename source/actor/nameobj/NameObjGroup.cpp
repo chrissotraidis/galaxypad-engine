@@ -1,4 +1,4 @@
-#include "actor/nameobj/NameObjGroup.h"
+#include "actor/NameObj/NameObjGroup.h"
 #include "os/gpr.h"
 #include "MR/util.h"
 
@@ -22,14 +22,28 @@ void NameObjGroup::pauseOffAll() const
     _savegpr_29();
 
     u32 curObjIdx = 0;
-    u32 curObjOffset = 0;
 
     while (curObjIdx < this->mNumObjs)
     {
-        MR::requestMovementOn(this->mObjs + curObjOffset);
+        MR::requestMovementOn(this->mObjs[curObjIdx]);
         curObjIdx++;
-        curObjOffset += 4;
     }
 
     _restgpr_29();
+}
+
+void NameObjGroup::initObjArray(s32 numObjs)
+{
+    this->_C = numObjs;
+    s16 size = numObjs << 2;
+    NameObj** arr = new NameObj*[size];
+    this->mObjs = arr;
+
+    u32 curObjIdx = 0;
+
+    while (curObjIdx < this->_C)
+    {
+        curObjIdx++;
+        this->mObjs[curObjIdx] = 0;
+    }
 }

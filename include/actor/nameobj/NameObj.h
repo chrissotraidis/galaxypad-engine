@@ -1,7 +1,7 @@
 #pragma once
 
 #include "types.h"
-#include "jmap/JMapInfoIter.h"
+#include "JMap/JMapInfoIter.h"
 
 class NameObj
 {

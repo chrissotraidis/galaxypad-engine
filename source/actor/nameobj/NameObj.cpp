@@ -1,7 +1,6 @@
 #pragma once
 
-#include "actor/nameobj/NameObj.h"
-#include "actor/nameobj/NameObjRegister.h"
+#include "actor/NameObj/NameObjRegister.h"
 #include "MR/util.h"
 #include "SingletonHolder.h"
 

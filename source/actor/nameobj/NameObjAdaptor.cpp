@@ -1,4 +1,4 @@
-#include "actor/nameobj/NameObjAdaptor.h"
+#include "actor/NameObj/NameObjAdaptor.h"
 
 NameObjAdaptor::NameObjAdaptor(const char *name) : NameObj(name)
 {
