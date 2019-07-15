@@ -1,7 +1,9 @@
-#pragma once
+#ifndef LIVEACTORGROUP_H
+#define LIVEACTORGROUP_H
 
-#include "actor/LiveActor/LiveActor.h"
-#include "actor/nameobj/NameObjGroup.h"
+#include "Actor/NameObj/NameObjGroup.h"
+#include "Actor/LiveActor/LiveActor.h"
+#include "MR/actor/LiveActorUtil.h"
 
 class LiveActorGroup : public NameObjGroup
 {
@@ -17,3 +19,5 @@ public:
     void appearAll();
     void killAll();
 };
+
+#endif // LIVEACTORGROUP_H

@@ -1,5 +1,4 @@
 #include "actor/LiveActor/LiveActorGroup.h"
-#include "MR/actor/LiveActorUtil.h"
 
 LiveActorGroup::LiveActorGroup(const char *name, s32 numObjs) : NameObjGroup(name, numObjs) { }
 

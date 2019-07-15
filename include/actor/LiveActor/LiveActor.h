@@ -1,8 +1,10 @@
-#pragma once
+#ifndef LIVEACTOR_H
+#define LIVEACTOR_H
 
-#include "actor/LiveActor/LiveActorFlag.h"
-#include "actor/nameobj/NameObj.h"
+#include "Actor/LiveActor/LiveActorFlag.h"
+#include "Actor/NameObj/NameObj.h"
 #include "JGeometry/TVec3.h"
+#include "Actor/Sensor/HitSensor.h"
 
 class LiveActor : public NameObj
 {
@@ -19,6 +21,8 @@ public:
     virtual void makeActorAppeared();
     virtual void kill();
     virtual void makeActorDead();
+
+    HitSensor* getSensor(const char *) const;
 
     JGeometry::TVec3<f32> mTranslation; // _C
     JGeometry::TVec3<f32> mRotation; // _18
@@ -41,3 +45,5 @@ public:
     u32* _84; // ActorLightCtrl*
     u32* _88; // ActorPadAndCameraCtrl*
 };
+
+#endif // LIVEACTOR_H
