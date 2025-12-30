@@ -61595,6 +61595,7 @@ WaitingQueue = .bss:0x8066BE30; // type:object size:0x20 scope:local data:4byte
 NandInfo = .bss:0x8066BE60; // type:object size:0x8C scope:global align:4
 NandCb = .bss:0x8066BEEC; // type:object size:0xBC scope:global align:4
 __ErrorInfo = .bss:0x8066BFC0; // type:object size:0x80 scope:global data:4byte
+__FirstErrorInfo = .bss:0x8066C040; // type:object size:0x80 scope:global data:4byte
 CheckBuffer = .bss:0x8066C0C0; // type:object size:0x20 scope:local
 dvdContexts = .bss:0x8066C0E0; // type:object size:0x80 scope:local data:4byte
 diRegValCache = .bss:0x8066C160; // type:object size:0x20 scope:local data:4byte
