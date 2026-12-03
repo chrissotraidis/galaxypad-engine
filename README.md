@@ -9,7 +9,7 @@ Smooth Motion at 120 FPS, an update-then-draw frame order for lower input
 latency, and a converter for Wii-format saves.
 
 This repository is independent of MacioGalaxy and Petari. Report problems with it
-to GalaxyPad, not to either project. It is based on MacioGalaxy commit
+to GalaxyPad or on its [Discord](https://discord.gg/xwHfUD2bxW), not to either project. It is based on MacioGalaxy commit
 `4bbf2af23d694a835652f7ac218034cb3cebade4`; GalaxyPad's changes are the commits
 after it. No game data is included. MacioGalaxy's own README follows.
 
